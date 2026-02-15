@@ -1,0 +1,163 @@
+{
+  "categories": {
+    "programming_languages": {
+      "label": "Programming Languages",
+      "skills": {
+        "python": { "weight": 9, "aliases": ["python3", "py"] },
+        "javascript": { "weight": 9, "aliases": ["js", "es6", "es2015", "ecmascript"] },
+        "typescript": { "weight": 8, "aliases": ["ts"] },
+        "java": { "weight": 8, "aliases": ["j2ee", "jdk"] },
+        "c++": { "weight": 7, "aliases": ["cpp", "c plus plus"] },
+        "c#": { "weight": 7, "aliases": ["csharp", "c sharp", "dotnet"] },
+        "c": { "weight": 6, "aliases": [] },
+        "go": { "weight": 7, "aliases": ["golang"] },
+        "rust": { "weight": 7, "aliases": [] },
+        "ruby": { "weight": 6, "aliases": ["rb"] },
+        "php": { "weight": 6, "aliases": [] },
+        "swift": { "weight": 7, "aliases": [] },
+        "kotlin": { "weight": 7, "aliases": ["kt"] },
+        "r": { "weight": 6, "aliases": ["r programming", "r language"] },
+        "scala": { "weight": 6, "aliases": [] },
+        "dart": { "weight": 5, "aliases": [] },
+        "sql": { "weight": 8, "aliases": ["structured query language"] },
+        "html": { "weight": 5, "aliases": ["html5"] },
+        "css": { "weight": 5, "aliases": ["css3", "cascading style sheets"] },
+        "bash": { "weight": 5, "aliases": ["shell", "shell scripting", "sh"] },
+        "matlab": { "weight": 5, "aliases": [] },
+        "perl": { "weight": 4, "aliases": [] },
+        "lua": { "weight": 4, "aliases": [] }
+      }
+    },
+    "frameworks_libraries": {
+      "label": "Frameworks & Libraries",
+      "skills": {
+        "react": { "weight": 9, "aliases": ["reactjs", "react.js", "react js"] },
+        "angular": { "weight": 8, "aliases": ["angularjs", "angular.js"] },
+        "vue": { "weight": 7, "aliases": ["vuejs", "vue.js", "vue js"] },
+        "next.js": { "weight": 8, "aliases": ["nextjs", "next js"] },
+        "node.js": { "weight": 9, "aliases": ["nodejs", "node js", "node"] },
+        "express": { "weight": 7, "aliases": ["expressjs", "express.js"] },
+        "django": { "weight": 8, "aliases": [] },
+        "flask": { "weight": 7, "aliases": [] },
+        "fastapi": { "weight": 7, "aliases": ["fast api"] },
+        "spring": { "weight": 8, "aliases": ["spring boot", "springboot"] },
+        "tensorflow": { "weight": 8, "aliases": ["tf"] },
+        "pytorch": { "weight": 8, "aliases": ["torch"] },
+        "pandas": { "weight": 7, "aliases": [] },
+        "numpy": { "weight": 7, "aliases": [] },
+        "scikit-learn": { "weight": 7, "aliases": ["sklearn", "scikit learn"] },
+        "keras": { "weight": 7, "aliases": [] },
+        "opencv": { "weight": 6, "aliases": ["cv2", "open cv"] },
+        "tailwind": { "weight": 6, "aliases": ["tailwindcss", "tailwind css"] },
+        "bootstrap": { "weight": 5, "aliases": [] },
+        "jquery": { "weight": 4, "aliases": [] },
+        "flutter": { "weight": 7, "aliases": [] },
+        "react native": { "weight": 7, "aliases": ["react-native"] },
+        ".net": { "weight": 7, "aliases": ["dotnet", "asp.net", "asp net"] },
+        "laravel": { "weight": 6, "aliases": [] },
+        "rails": { "weight": 6, "aliases": ["ruby on rails", "ror"] },
+        "svelte": { "weight": 6, "aliases": ["sveltejs"] },
+        "nestjs": { "weight": 6, "aliases": ["nest.js"] },
+        "graphql": { "weight": 7, "aliases": ["graph ql"] },
+        "redux": { "weight": 6, "aliases": [] },
+        "matplotlib": { "weight": 5, "aliases": [] },
+        "spacy": { "weight": 6, "aliases": [] },
+        "nltk": { "weight": 5, "aliases": ["natural language toolkit"] },
+        "hugging face": { "weight": 7, "aliases": ["huggingface", "transformers"] }
+      }
+    },
+    "databases": {
+      "label": "Databases",
+      "skills": {
+        "mysql": { "weight": 7, "aliases": ["my sql"] },
+        "postgresql": { "weight": 8, "aliases": ["postgres", "psql"] },
+        "mongodb": { "weight": 7, "aliases": ["mongo"] },
+        "sqlite": { "weight": 5, "aliases": [] },
+        "redis": { "weight": 7, "aliases": [] },
+        "elasticsearch": { "weight": 7, "aliases": ["elastic search", "elastic"] },
+        "firebase": { "weight": 6, "aliases": [] },
+        "dynamodb": { "weight": 6, "aliases": ["dynamo db"] },
+        "cassandra": { "weight": 6, "aliases": [] },
+        "oracle": { "weight": 6, "aliases": ["oracle db"] },
+        "sql server": { "weight": 6, "aliases": ["mssql", "ms sql"] },
+        "neo4j": { "weight": 5, "aliases": [] },
+        "supabase": { "weight": 5, "aliases": [] }
+      }
+    },
+    "cloud_devops": {
+      "label": "Cloud & DevOps",
+      "skills": {
+        "aws": { "weight": 9, "aliases": ["amazon web services"] },
+        "azure": { "weight": 8, "aliases": ["microsoft azure"] },
+        "gcp": { "weight": 8, "aliases": ["google cloud", "google cloud platform"] },
+        "docker": { "weight": 8, "aliases": [] },
+        "kubernetes": { "weight": 8, "aliases": ["k8s"] },
+        "jenkins": { "weight": 6, "aliases": [] },
+        "terraform": { "weight": 7, "aliases": [] },
+        "ansible": { "weight": 6, "aliases": [] },
+        "ci/cd": { "weight": 7, "aliases": ["cicd", "continuous integration", "continuous deployment"] },
+        "github actions": { "weight": 6, "aliases": [] },
+        "nginx": { "weight": 5, "aliases": [] },
+        "linux": { "weight": 7, "aliases": ["ubuntu", "centos", "debian"] },
+        "heroku": { "weight": 4, "aliases": [] },
+        "vercel": { "weight": 5, "aliases": [] },
+        "netlify": { "weight": 4, "aliases": [] }
+      }
+    },
+    "tools_platforms": {
+      "label": "Tools & Platforms",
+      "skills": {
+        "git": { "weight": 8, "aliases": ["github", "gitlab", "bitbucket", "version control"] },
+        "jira": { "weight": 5, "aliases": [] },
+        "figma": { "weight": 5, "aliases": [] },
+        "postman": { "weight": 5, "aliases": [] },
+        "vs code": { "weight": 3, "aliases": ["visual studio code", "vscode"] },
+        "webpack": { "weight": 5, "aliases": [] },
+        "vite": { "weight": 5, "aliases": [] },
+        "jupyter": { "weight": 5, "aliases": ["jupyter notebook", "jupyter lab"] },
+        "tableau": { "weight": 6, "aliases": [] },
+        "power bi": { "weight": 6, "aliases": ["powerbi"] },
+        "excel": { "weight": 4, "aliases": ["microsoft excel", "ms excel"] },
+        "slack": { "weight": 3, "aliases": [] },
+        "trello": { "weight": 3, "aliases": [] },
+        "notion": { "weight": 3, "aliases": [] },
+        "confluence": { "weight": 4, "aliases": [] }
+      }
+    },
+    "ai_ml_data": {
+      "label": "AI / ML / Data Science",
+      "skills": {
+        "machine learning": { "weight": 9, "aliases": ["ml"] },
+        "deep learning": { "weight": 9, "aliases": ["dl", "neural networks"] },
+        "natural language processing": { "weight": 8, "aliases": ["nlp"] },
+        "computer vision": { "weight": 8, "aliases": ["cv", "image processing"] },
+        "data analysis": { "weight": 7, "aliases": ["data analytics"] },
+        "data engineering": { "weight": 7, "aliases": [] },
+        "data visualization": { "weight": 6, "aliases": ["data viz"] },
+        "big data": { "weight": 7, "aliases": ["hadoop", "spark", "apache spark"] },
+        "llm": { "weight": 8, "aliases": ["large language models", "gpt", "chatgpt", "openai"] },
+        "prompt engineering": { "weight": 6, "aliases": [] },
+        "rag": { "weight": 7, "aliases": ["retrieval augmented generation"] },
+        "mlops": { "weight": 7, "aliases": ["ml ops"] },
+        "statistical analysis": { "weight": 6, "aliases": ["statistics"] },
+        "a/b testing": { "weight": 5, "aliases": ["ab testing"] },
+        "feature engineering": { "weight": 6, "aliases": [] }
+      }
+    },
+    "soft_skills": {
+      "label": "Soft Skills",
+      "skills": {
+        "leadership": { "weight": 5, "aliases": ["team lead", "team leadership"] },
+        "communication": { "weight": 5, "aliases": ["verbal communication", "written communication"] },
+        "teamwork": { "weight": 4, "aliases": ["collaboration", "team player"] },
+        "problem solving": { "weight": 5, "aliases": ["problem-solving", "analytical thinking"] },
+        "project management": { "weight": 6, "aliases": ["pm"] },
+        "agile": { "weight": 6, "aliases": ["scrum", "kanban", "agile methodology"] },
+        "mentoring": { "weight": 4, "aliases": ["coaching", "training"] },
+        "presentation": { "weight": 4, "aliases": ["public speaking"] },
+        "critical thinking": { "weight": 4, "aliases": [] },
+        "time management": { "weight": 4, "aliases": [] }
+      }
+    }
+  }
+}

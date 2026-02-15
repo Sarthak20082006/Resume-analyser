@@ -1,0 +1,311 @@
+{
+    "roles": [
+        {
+            "title": "Frontend Developer",
+            "description": "Builds user interfaces and web experiences",
+            "required_skills": [
+                "html",
+                "css",
+                "javascript",
+                "react"
+            ],
+            "preferred_skills": [
+                "typescript",
+                "tailwind",
+                "vue",
+                "angular",
+                "next.js",
+                "redux",
+                "figma",
+                "webpack",
+                "git"
+            ],
+            "category": "Web Development"
+        },
+        {
+            "title": "Backend Developer",
+            "description": "Designs and builds server-side systems and APIs",
+            "required_skills": [
+                "python",
+                "sql",
+                "git"
+            ],
+            "preferred_skills": [
+                "node.js",
+                "java",
+                "django",
+                "flask",
+                "fastapi",
+                "express",
+                "postgresql",
+                "mongodb",
+                "docker",
+                "rest api",
+                "graphql"
+            ],
+            "category": "Web Development"
+        },
+        {
+            "title": "Full Stack Developer",
+            "description": "Works across frontend and backend technologies",
+            "required_skills": [
+                "javascript",
+                "html",
+                "css",
+                "sql"
+            ],
+            "preferred_skills": [
+                "react",
+                "node.js",
+                "python",
+                "typescript",
+                "mongodb",
+                "postgresql",
+                "docker",
+                "git",
+                "next.js",
+                "express"
+            ],
+            "category": "Web Development"
+        },
+        {
+            "title": "Data Analyst",
+            "description": "Analyzes data to derive business insights",
+            "required_skills": [
+                "sql",
+                "python",
+                "data analysis"
+            ],
+            "preferred_skills": [
+                "excel",
+                "tableau",
+                "power bi",
+                "pandas",
+                "data visualization",
+                "statistical analysis",
+                "r",
+                "matplotlib"
+            ],
+            "category": "Data & Analytics"
+        },
+        {
+            "title": "Data Scientist",
+            "description": "Applies ML and statistics to solve complex data problems",
+            "required_skills": [
+                "python",
+                "machine learning",
+                "sql"
+            ],
+            "preferred_skills": [
+                "deep learning",
+                "pandas",
+                "numpy",
+                "scikit-learn",
+                "tensorflow",
+                "pytorch",
+                "statistical analysis",
+                "data visualization",
+                "r",
+                "jupyter"
+            ],
+            "category": "Data & Analytics"
+        },
+        {
+            "title": "Data Engineer",
+            "description": "Builds and maintains data pipelines and infrastructure",
+            "required_skills": [
+                "python",
+                "sql",
+                "data engineering"
+            ],
+            "preferred_skills": [
+                "big data",
+                "aws",
+                "docker",
+                "postgresql",
+                "mongodb",
+                "kafka",
+                "airflow",
+                "terraform",
+                "linux"
+            ],
+            "category": "Data & Analytics"
+        },
+        {
+            "title": "AI / ML Engineer",
+            "description": "Designs and deploys machine learning models",
+            "required_skills": [
+                "python",
+                "machine learning",
+                "deep learning"
+            ],
+            "preferred_skills": [
+                "tensorflow",
+                "pytorch",
+                "scikit-learn",
+                "natural language processing",
+                "computer vision",
+                "docker",
+                "mlops",
+                "aws",
+                "llm",
+                "numpy"
+            ],
+            "category": "AI & Machine Learning"
+        },
+        {
+            "title": "NLP Engineer",
+            "description": "Specializes in language understanding and text processing",
+            "required_skills": [
+                "python",
+                "natural language processing",
+                "machine learning"
+            ],
+            "preferred_skills": [
+                "spacy",
+                "nltk",
+                "hugging face",
+                "deep learning",
+                "llm",
+                "pytorch",
+                "tensorflow",
+                "rag",
+                "prompt engineering"
+            ],
+            "category": "AI & Machine Learning"
+        },
+        {
+            "title": "DevOps Engineer",
+            "description": "Manages infrastructure, CI/CD, and deployment pipelines",
+            "required_skills": [
+                "linux",
+                "docker",
+                "ci/cd"
+            ],
+            "preferred_skills": [
+                "kubernetes",
+                "aws",
+                "terraform",
+                "ansible",
+                "jenkins",
+                "git",
+                "python",
+                "bash",
+                "nginx",
+                "github actions"
+            ],
+            "category": "Infrastructure"
+        },
+        {
+            "title": "Cloud Engineer",
+            "description": "Designs and manages cloud infrastructure and services",
+            "required_skills": [
+                "aws",
+                "linux",
+                "docker"
+            ],
+            "preferred_skills": [
+                "azure",
+                "gcp",
+                "kubernetes",
+                "terraform",
+                "ci/cd",
+                "python",
+                "networking",
+                "security"
+            ],
+            "category": "Infrastructure"
+        },
+        {
+            "title": "Mobile Developer",
+            "description": "Builds native or cross-platform mobile applications",
+            "required_skills": [
+                "javascript"
+            ],
+            "preferred_skills": [
+                "react native",
+                "flutter",
+                "swift",
+                "kotlin",
+                "dart",
+                "typescript",
+                "firebase",
+                "git"
+            ],
+            "category": "Mobile Development"
+        },
+        {
+            "title": "UI/UX Designer",
+            "description": "Designs user interfaces and user experiences",
+            "required_skills": [
+                "figma",
+                "html",
+                "css"
+            ],
+            "preferred_skills": [
+                "javascript",
+                "tailwind",
+                "bootstrap",
+                "presentation",
+                "communication",
+                "problem solving"
+            ],
+            "category": "Design"
+        },
+        {
+            "title": "Cybersecurity Analyst",
+            "description": "Protects systems and data from security threats",
+            "required_skills": [
+                "linux",
+                "python"
+            ],
+            "preferred_skills": [
+                "networking",
+                "bash",
+                "aws",
+                "docker",
+                "critical thinking",
+                "problem solving"
+            ],
+            "category": "Security"
+        },
+        {
+            "title": "Project Manager (Tech)",
+            "description": "Leads technical projects and coordinates teams",
+            "required_skills": [
+                "project management",
+                "agile",
+                "communication"
+            ],
+            "preferred_skills": [
+                "jira",
+                "leadership",
+                "teamwork",
+                "presentation",
+                "problem solving",
+                "time management",
+                "confluence"
+            ],
+            "category": "Management"
+        },
+        {
+            "title": "QA / Test Engineer",
+            "description": "Ensures software quality through testing",
+            "required_skills": [
+                "python",
+                "git"
+            ],
+            "preferred_skills": [
+                "javascript",
+                "sql",
+                "ci/cd",
+                "docker",
+                "agile",
+                "problem solving",
+                "a/b testing",
+                "postman"
+            ],
+            "category": "Quality Assurance"
+        }
+    ]
+}
